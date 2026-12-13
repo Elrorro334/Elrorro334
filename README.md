@@ -17,7 +17,8 @@
 
 ## 👨‍💻 Sobre mí
 
-*   🎓 **Estudiante de 10mo cuatrimestre** de Ingeniería en Desarrollo y Gestión de Software en la **UTTT**.
+*   🎓 **Estudiante de 11vo cuatrimestre** de Ingeniería en Desarrollo y Gestión de Software en la **UTTT**.
+*   En proceso de estadías actualmente de Enero a Abril de 2027
 *   📍 **Ubicación:** Originario de Jilotepec, Edo. Mex., viviendo en Tula, Hidalgo.
 *   🏢 **Fundador** en **[Rodnix](https://rodnix.com.mx)**, agencia de soluciones digitales a la medida.
 *   🤝 **Trabajo en equipo e Innovación:** Participante en importantes competencias de desarrollo, destacando el **Hackathon de Tiendas 3B** en la CDMX y en **Talent Land** colaborando con **Grupo Salinas**.
